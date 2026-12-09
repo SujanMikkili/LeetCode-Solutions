@@ -1,3 +1,5 @@
+#array
+
 """class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
         freq=[]
@@ -7,12 +9,19 @@
         freq.sort(key=lambda x:x[1],reverse=True)
         return [freq[i][0] for i in range(k)]"""
 
+#sorting
 
-
-class Solution:
+"""class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
         freq={}
         for num in nums:
             freq[num]=freq.get(num,0)+1
         sorted_ele =sorted(freq.items(),key=lambda x:x[1],reverse=True)
-        return [sorted_ele[i][0] for i in range(k)]
+        return [sorted_ele[i][0] for i in range(k)]"""
+
+
+#Hashing
+class Solution:
+    def topKFrequent(self, nums: list[int], k: int) -> list[int]:
+        freq =Counter(nums)
+        return[num for num,count in freq.most_common(k)]
