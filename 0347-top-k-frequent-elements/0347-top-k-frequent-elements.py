@@ -23,5 +23,10 @@
 #Hashing
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        freq =Counter(nums)
-        return[num for num,count in freq.most_common(k)]
+        freq = Counter(nums)
+        result = []
+
+        for num, count in freq.most_common(k):
+            result.append(num)
+
+        return result
