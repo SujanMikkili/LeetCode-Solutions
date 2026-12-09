@@ -34,6 +34,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0012-integer-to-roman](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -42,6 +43,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0012-integer-to-roman](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
+| [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -68,4 +70,5 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0015-3sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
