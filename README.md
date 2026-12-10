@@ -25,6 +25,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0001-two-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
+| [0036-valid-sudoku](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -36,6 +37,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0003-longest-substring-without-repeating-characters](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0036-valid-sudoku](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
@@ -103,4 +105,8 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0036-valid-sudoku](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0036-valid-sudoku/) | Medium |
 <!---LeetCode Topics End-->
