@@ -53,6 +53,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0013-roman-to-integer](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0125-valid-palindrome](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -63,6 +64,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
+| [0125-valid-palindrome](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
