@@ -145,4 +145,5 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0175-combine-two-tables/) | Easy |
 | [0176-second-highest-salary](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0176-second-highest-salary/) | Medium |
+| [0197-rising-temperature](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0197-rising-temperature/) | Easy |
 <!---LeetCode Topics End-->
