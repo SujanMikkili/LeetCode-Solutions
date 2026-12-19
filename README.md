@@ -29,6 +29,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0036-valid-sudoku](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0042-trapping-rain-water](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
@@ -76,6 +77,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0042-trapping-rain-water](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
