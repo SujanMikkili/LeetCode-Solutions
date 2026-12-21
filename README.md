@@ -46,6 +46,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0347-top-k-frequent-elements](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
+| [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +74,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0049-group-anagrams](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,4 +195,5 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
+| [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
 <!---LeetCode Topics End-->
