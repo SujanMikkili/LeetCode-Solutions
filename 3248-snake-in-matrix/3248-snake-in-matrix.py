@@ -8,6 +8,6 @@ class Solution:
                 i+=1
             elif command=="RIGHT":
                 j+=1
-            elif command=="LEFT":
+            else:
                 j-=1
         return (i*n)+j
