@@ -44,6 +44,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0283-move-zeroes](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,6 +145,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,4 +186,8 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 <!---LeetCode Topics End-->
