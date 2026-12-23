@@ -35,6 +35,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0054-spiral-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0075-sort-colors](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -89,6 +90,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0015-3sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0075-sort-colors](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
@@ -113,6 +115,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0015-3sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0075-sort-colors](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
@@ -199,4 +202,12 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0054-spiral-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
