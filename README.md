@@ -47,6 +47,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0283-move-zeroes](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
