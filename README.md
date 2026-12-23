@@ -48,6 +48,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0347-top-k-frequent-elements](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -66,6 +67,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0268-missing-number](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +84,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
