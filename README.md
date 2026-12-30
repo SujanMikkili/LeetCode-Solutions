@@ -41,6 +41,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
@@ -88,6 +89,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0713-subarray-product-less-than-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -158,6 +160,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -178,6 +181,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
