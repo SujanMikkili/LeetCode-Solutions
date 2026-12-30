@@ -51,6 +51,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [0867-transpose-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -165,6 +166,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0209-minimum-size-subarray-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
