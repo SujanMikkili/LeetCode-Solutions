@@ -224,6 +224,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [1667-fix-names-in-a-table](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1729-find-followers-count](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1729-find-followers-count/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+| [1978-employees-whose-manager-left-the-company](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
