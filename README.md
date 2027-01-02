@@ -220,6 +220,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0584-find-customer-referee/) | Easy |
+| [1667-fix-names-in-a-table](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
