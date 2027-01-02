@@ -73,6 +73,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0268-missing-number](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0438-find-all-anagrams-in-a-string](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -86,6 +87,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0125-valid-palindrome](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
+| [0438-find-all-anagrams-in-a-string](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3248-snake-in-matrix](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/3248-snake-in-matrix/) | Easy |
@@ -95,6 +97,7 @@ LeetCode solutions in Python covering Data Structures, Algorithms and Problem So
 | [0003-longest-substring-without-repeating-characters](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0438-find-all-anagrams-in-a-string](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/SujanMikkili/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
